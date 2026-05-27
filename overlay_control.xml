@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="#DD222222"
+    android:padding="8dp"
+    android:gravity="center_vertical">
+
+    <View
+        android:id="@+id/drag_handle"
+        android:layout_width="24dp"
+        android:layout_height="48dp"
+        android:background="#444"
+        android:layout_marginEnd="8dp"/>
+
+    <TextView
+        android:id="@+id/tv_coordinates"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:text="⏸️ متوقف"
+        android:textColor="#FFF"
+        android:textSize="10sp"
+        android:maxLines="2"/>
+
+    <Button
+        android:id="@+id/btn_record"
+        android:layout_width="48dp"
+        android:layout_height="36dp"
+        android:text="🔴"
+        android:textSize="14sp"
+        android:layout_marginEnd="4dp"/>
+
+    <Button
+        android:id="@+id/btn_send"
+        android:layout_width="48dp"
+        android:layout_height="36dp"
+        android:text="📤"
+        android:textSize="14sp"
+        android:layout_marginEnd="4dp"/>
+
+    <Button
+        android:id="@+id/btn_clear"
+        android:layout_width="48dp"
+        android:layout_height="36dp"
+        android:text="🗑️"
+        android:textSize="14sp"/>
+
+</LinearLayout>

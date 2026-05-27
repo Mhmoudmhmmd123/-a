@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Touch Controller</string>
+    <string name="accessibility_description">هذه الخدمة تسمح للتطبيق بتسجيل حركات اللمس وإرسالها كأوامر.</string>
+</resources>
